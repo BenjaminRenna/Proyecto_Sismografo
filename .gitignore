@@ -1,0 +1,6 @@
+# Archivos generados por PlatformIO y VS Code
+.pio/
+.vscode/
+
+# Registros binarios de prueba en Processing
+*.dat
