@@ -14,4 +14,4 @@ Sistema de adquisición, procesamiento y registro de actividad sísmica desarrol
 ## Estructura del Repositorio
 
 * [`arduino/`](./arduino): Código fuente del microcontrolador, configuración de PlatformIO y diagrama de simulación en Wokwi.
-* [`processing/`](./processing): Interfaz gráfica, lógica de detección, estructuras dinámicas (lista enlazada) y persistencia binaria.
+* [`processing/`](./procesing): Interfaz gráfica, lógica de detección, estructuras dinámicas (lista enlazada) y persistencia binaria.
